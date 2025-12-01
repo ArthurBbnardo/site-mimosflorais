@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+
+body {
+    background-image: url(../images/fundo_mimos.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    color: rgb(0, 0, 0);
+    line-height: 2.0;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+#cabecalho {
+    background-color: rgb(255, 151, 194);
+    margin-bottom: 30px;
+}
+
+#cabecalho #logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    font-size: 25px;
+    color: #fff;
+}
+
+#cabecalho #logo img{
+    width: 80px;
+    border-radius: 50px;
+}
+
+#cabecalho #menu ul {
+    display: flex;
+    list-style: none;
+}
+
+#cabecalho #menu a {
+    background-color: rgb(255, 151, 194);
+    color: #fff;
+    text-decoration: none;
+    padding: 20px;
+    display: block;
+    transition: all 0.3s linear;
+    border-radius: 10px;
+}
+
+#cabecalho #menu a:hover {
+    background-color: rgb(255, 0, 128);
+}
+
+#cabecalho .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.titulo {
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 30px;;
+}
+
+#buques img {
+    float: left;
+    width: 200px;
+    border-radius: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+#buques p {
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+#rosas img{
+    float: right;
+    width: 200px;
+    border-radius: 20px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+#rosas p {
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+#rodape {
+    background-color: rgb(255, 151, 194);
+    padding: 20px;
+    text-align: center;
+    color: black;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+#galeria a {
+    display: flex;
+    align-items: center;
+    height: 200px;
+    overflow: hidden;
+}
+
+#galeria img {
+    display: block;
+    width: 100%;
+    transition: all 0.3s linear;
+}
+
+#galeria {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+#galeria img:hover {
+    transform: scale(1.1);
+}
+
+#feedback img {
+    display: block;
+    width: 100%;
+    transition: all 0.3s linear;
+}
+
+#feedback {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+#feedback img:hover {
+    transform: scale(1.1);
+}
+
+.container {
+    overflow: hidden;
+}
+
+#fundadora .imagem-principal {
+    float: left;
+    width: 300px;
+    border-radius: 20px;
+    margin-right: 20px;
+}
+
+#fundadora .imagem-principal2 {
+    float: right;
+    width: 300px;
+    border-radius: 20px;
+    margin-left: 20px;
+}
+
+#fundadora p {
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+#premios .imagem-principal {
+    float: left;
+    width: 400px;
+    border-radius: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+#premios .imagem-principal2 {
+    float: right;
+    width: 250px;
+    border-radius: 20px;
+    margin-left: 20px;
+    margin-bottom: 50px;
+}
+
+#premios p {
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+#contato .img_contato {
+    float: left;
+    width: 300px;
+    border-radius: 10px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+.instagram {
+    width: 50px;
+    border-radius: 15px;
+}
+
+#contato p {
+    text-align: justify;
+    margin-bottom: 15px;
+}
